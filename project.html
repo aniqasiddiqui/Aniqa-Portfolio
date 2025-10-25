@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+    
+    <!-- Google Fonts for typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets for different screen sizes -->
+    <link rel="stylesheet" href="main.css" media="screen">
+    <link rel="stylesheet" href="mobile.css" media="screen and (max-width: 800px)">
+    <link rel="stylesheet" href="desktop.css" media="screen and (min-width: 800px)">
+    
+    <title>Aniqa Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <!-- Logo / Branding -->
+        <a href="#" class="logo">Aniqa Siddiqui</a>
+
+        <!-- Navigation menu -->
+        <nav>
+            <div class="nav-bar">
+                <input type="checkbox" id="checkbox"> <!-- Checkbox for toggling mobile menu -->
+                <span class="menu">
+                    <!-- Navigation links -->
+                    <a href="index.html" class="active">About</a>
+                    <a href="project.html" class="active">Projects</a>
+                    <a href="contact.html" class="active">Contact</a>
+                    
+                    <!-- Close button for mobile menu -->
+                    <label for="checkbox" class="close-menu"><i class="fas fa-times"></i></label>
+                </span>
+                <!-- Open button for mobile menu -->
+                <label for="checkbox" class="open-menu"><i class="fas fa-bars"></i></label>
+            </div> 
+        </nav>
+    </header>
+
+    <section class="project">
+        <!-- Projects Section -->
+        <h1>My Projects</h1>
+        <p>Here are some of my works! Click on them to see details and learn more about my work.</p>
+        
+        <div class="project-content">
+            <!-- Placeholder project links -->
+            <h3>Adidas Colour Analysis</h3>
+            <p>Data analysis project exploring the most common colours in Adidas products.</p>
+            <a href="c:\Users\ann_s\Downloads\Adidas report.pdf" target="_blank">View Project</a>
+            <a href="https://github.com/aniqasiddiqui/adidas_colour_analysis" target="_blank">View Code</a>
+
+            <h3>Tic-Tac-Toe game</h3>
+            <p>Python Tkinter project building an interactive Tic-Tac-Toe game with real-time win detection and game reset functionality.</p>
+            <a href="https://github.com/aniqasiddiqui/Tic-Tac-Toe" target="_blank">View Code</a>
+
+            <h3>Snackman game</h3>
+            <p>Developed a fully interactive Snackman game using HTML, CSS, and JavaScript. This project features keyboard controls, dynamic score tracking, collision detection, and responsive game design playable directly in the browser.</p>
+            <a href="https://github.com/aniqasiddiqui/Snackman-game" target="_blank">View Code</a>
+        </div>
+    </section>
+
+    <footer>
+        <!-- Footer with copyright info -->
+        <p>&copy; Aniqa 2025</p>
+    </footer>
+</body>
+</html>

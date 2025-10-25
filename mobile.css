@@ -1,0 +1,765 @@
+/* Resetting some default browser styles and ensure consistency */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+}
+
+/* Setting the base font size */
+html{
+    font-size: 62.5%;
+}
+
+/* Define full viewport height and prevent horizontal scrolling */
+body{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Styling the header with a background color, shadow, and fixed position */
+header{
+    background-color: transparent;
+    filter: drop-shadow(10px);
+    display: grid;
+    grid-template-columns: 1fr auto 1fr; /* Center the middle element */
+    align-items: center;
+    z-index: 1000; /* Ensuring that the header stays on top */
+    grid-area: header;
+    background-color: #DDC3D0;
+    padding: 2.0em;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* Styling navigation links */
+nav a{
+    font-size: 1rem;
+    color: rgb(0, 0, 0);
+    font-family: sans-serif;
+}
+
+/* Changing link color on hover */
+nav a:hover{
+    color: white;
+}
+
+/* Styling the logo with font size, color, and weight */
+.logo{
+    font-size: 1.3rem;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: sans-serif;
+    justify-content: right;
+}
+
+/* enlarging the logo when hovered */
+.logo:hover{
+    transform: scale(1.1);
+}
+
+/* Section styling */
+section{
+    min-height: 100vh; /* Full viewport height */
+    padding: 5rem 9% 5rem; /* Padding for spacing */
+}
+
+/* Home section layout */
+.home{
+    display: grid; /* Grid layout */
+    justify-content: center; /* Centers horizontally */
+    align-items: center; /* Centers vertically */
+    gap: 8rem; /* Space between items */
+    background-color: white; /* White background */
+}
+
+/* Heading styling */
+.home .home-content h1{
+    font-size: 2.7rem; /* Large text */
+    font-weight: 600; /* Bold text */
+    line-height: 3; /* Spacing between lines */
+    text-align: center; /* Centered text */
+    margin-bottom: 45px; /* Space below heading */
+    position: relative; /* For pseudo-element */
+}
+
+/* Decorative line under heading */
+.home-content h1::after{
+    content: "";
+    display: grid;
+    width: 60px; /* Line width */
+    height: 3px; /* Line thickness */
+    background-color: #DDC3D0; /* Line color */
+    border-radius: 2px; /* Rounded corners */
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 12px;
+}
+
+/* Paragraph styling */
+.home-content p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #7c6470;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.paragraph p{
+    line-height: 1.7;
+}
+
+/* Image styling */
+.home-content img{
+    border-radius: 50%; /* Circular image */
+    position: relative;
+    width: 17em; /* Size of the image */
+    border-radius: 100%;
+    box-shadow: 0 0 25px #DDC3D0; /* Shadow effect */
+    cursor: pointer; /* Pointer on hover */
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin: 0 auto 25px; /* Centered with bottom margin */
+    transform: translateY(-10%); /* Slight lift */
+    box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 8px 0 rgba(0, 0, 0, 0.19);
+}
+
+/* Flexbox version for centering home content */
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Social icons container */
+.social-icons{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    display: inline-flex;
+}
+
+/* Styling for individual social icons */
+.social-icons a{
+    width: 4rem;
+    height: 4rem;
+    background-color: transparent;
+    font-size: 2.5rem;
+    border-radius: 50%;
+    margin: 2rem 0.9rem 7rem 0;
+    gap: 15px;
+    color: #7c6470;
+}
+
+/* Hover effect for social icons */
+.social-icons a:hover{
+    color: #000000;
+    transform: scale(1.1) translateY(-3px);
+}
+
+/* Contact section heading */
+.contact-content h1{
+    font-size: 2.8rem;
+    font-weight: 600;
+    line-height: 3.8;
+    text-align: center;
+    margin-top: 10px;
+    position: relative;
+    margin-left: 10px;
+}
+
+/* Underline decoration for contact heading */
+.contact-content h1::after{
+    content: "";
+    display: grid;
+    width: 55px;
+    height: 3.4px;
+    background-color: #DDC3D0;
+    border-radius: 2px;
+
+    position: absolute;
+    right: 50%;
+    transform: translateX(38%);
+    bottom: 25px;
+}
+
+/* Contact text styling */
+.contact-content p{
+    font-size: 1.4em; 
+    color: #7c6470;
+    max-width: 800px;
+    margin-bottom: 30px;
+    line-height: 1;
+    margin-left: 1em;
+    text-align: center;
+}
+
+/* Wrapper for grid layout */
+.wrapper{
+    display: grid;
+    grid-template-columns: 1fr auto;
+}
+
+/* Purple box style */
+.box-purple{
+    width: 80vw;
+    height: 115vw;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    margin-left: auto;
+    transform: translateX(0%);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 8px 0 rgba(0, 0, 0, 0.19);
+    background-color: #7c6470;
+}
+
+/* Title inside the purple box */
+.box-purple h1{
+    text-align: left;
+    line-height: 12;
+    color: white;
+    margin-left: 60px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size: 2.3rem;
+    transform: translateY(-60px);
+}
+
+/* Social icon container: centers the icons horizontally */
+.social-icon{
+    width: 100%; 
+    justify-content: left; /* Aligns items to the left */
+    margin-top: 20px; 
+    display: inline-flex; /* Aligns icons in a row */
+}
+
+/* Individual social icon styling */
+.social-icon a{
+    width: 4rem; /* Icon size width */
+    height: 4rem; /* Icon size height */
+    background-color: transparent; 
+    font-size: 2.6rem; 
+    border-radius: 50%; /* Circular shape for the icon */
+    margin: 2rem 0.9rem 2rem 0; 
+    gap: 5px; /* Space between multiple icons */
+    color: white; /* White color for icons */
+}
+
+/* Hover effect for social icons */
+.social-icon a:hover{
+    color: #000000; 
+    transform: scale(1.1) translateY(-3px); 
+}
+
+/* Contact information section heading style */
+.contact-info{
+    font-size: 1.5rem; 
+    color: #fff; 
+    transform: translateY(-170px); /* Moves text vertically */
+    font-family: 'Poppins', sans-serif; 
+    font-weight: 300; 
+}
+
+/* Styling for icons in the contact info section */
+.contact-info i{
+    color: #fff; 
+    margin-right: 20px; 
+    margin-left: 50px; 
+    line-height: 4.5; 
+}
+
+/* Form container with column layout */
+form{
+    display: flex; /* Flexbox layout */
+    flex-direction: column; 
+    align-items: center; 
+    background: #fff; 
+    padding: 30px; /* Padding inside the form */
+    width: 400px; 
+    line-height: 3; /* Line spacing between form elements */
+}
+
+/* Styling for form input fields and textareas */
+form input, form textarea{
+    width: 100%; /* Full width for inputs */
+    padding: 14px; 
+    margin-bottom: 32px; 
+    border: none; /* No border */
+    border-radius: 25px; 
+    outline: none; /* Removes focus outline */
+    font-size: 14px; /* Font size for the input text */
+    background: #f9f9f9; 
+    box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.05); 
+}
+
+/* Specific styles for textareas (larger field for text input) */
+form textarea{
+    height: 100px; /* Sets fixed height */
+    resize: none; /* Disables resizing of the textarea */
+}
+
+/* Submit button styling */
+form input[type="submit"]{
+    background: #7c6470; /* Purple background color */
+    color: #fff; 
+    padding: 14px 20px; 
+    border: none; /* No border */
+    border-radius: 25px;
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 16px; 
+    font-weight: bold; /* Bold text for emphasis */
+    transition: all 0.3s ease; /* Smooth transition for hover effect */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.05); 
+    width: 100%; 
+    margin-bottom: 30px; 
+}
+
+/* Hover effect for the submit button */
+form input[type="submit"]:hover{
+    background: #DDC3D0; 
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.05); 
+}
+
+/* Menu button styles (for opening and closing the menu) */
+.open-menu, .close-menu{
+    position: absolute; 
+    cursor: pointer; 
+    font-size: 1.5rem; /* Font size for menu icons */
+}
+
+/* Positioning for the open menu button */
+.open-menu{
+    top: 50%; /* Centers vertically */
+    right: 20px; /* Positions on the right side */
+    transform: translateY(-50%); 
+}
+
+/* Positioning for the close menu button */
+.close-menu{
+    top: 20px; 
+    right: 20px;
+}
+
+/* Hide checkbox (used for menu toggle) */
+#checkbox { display: none; }
+
+/* Menu container styles */
+.menu {
+    flex-direction: column;  /* Arranges items vertically */
+    align-items: center;     
+    justify-content: center; /* Centers items vertically */
+    width: 80%;              
+    height: 100vh;           
+    position: fixed;         
+    top: 0;                  
+    right: -100%;            
+    z-index: 100;            
+    background-color: #DDC3D0; /* Light background color */
+    transition: all 0.2s ease-in-out; /* Smooth transition for menu sliding */
+}
+
+/* Menu link styles */
+.menu a {
+    padding: 10px;           
+    font-size: 1.8em;       
+    margin-top: 0px;        
+    text-align: center;      
+    line-height: 3;          
+    transform: translateY(400%); /* Initially off-screen vertically */
+    list-style: none;        
+    text-decoration: none;   
+    display: block;          
+}
+
+/* Menu toggle button visibility */
+.open-menu, .close-menu {
+    display: block;          
+}
+
+/* Toggle menu position when checkbox is checked */
+#checkbox:checked ~ .menu {
+    right: 0;                /* Moves the menu into view */
+}
+
+/* Circle animation for menu entry */
+.circle {
+    background-color: #7c6470; /* Circle color */
+    width: 7em;              
+    height: 7em;                 
+    border-radius: 100%;         
+    position: absolute;          
+    right: 0;  /* Position on the right */
+    transform: translateY(-50px); 
+    margin-right: 9.8em;         /* Positions it away from the right edge */
+    animation: expandCircle 1.5s ease-out forwards; /* Animation for expanding circle */
+}
+
+/* Keyframes for expanding circle animation */
+@keyframes expandCircle {
+    0% {
+        width: 2em;  /* Start with a small circle */
+        height: 2em;
+        opacity: 0;   /* Start with invisible circle */
+    }
+    50% {
+        opacity: 1; /* Fade in the circle */
+    }
+    100% {
+        width: 7em;           
+        height: 7em;
+    }
+}
+
+/* Second circle with similar animation */
+.circle2 {
+    background-color: #7c6470;
+    width: 7em;
+    height: 7em;
+    border-radius: 100%;
+    position: absolute;
+    left: 0; /* Position on the left */
+    margin-top: 12em; /* Moves it down vertically */
+    margin-left: 9.9em; /* Adds space on the left */
+    animation: expandCircle2 1.5s ease-out forwards;
+}
+
+/* Keyframes for the second expanding circle */
+@keyframes expandCircle2 {
+    0% {
+        width: 2em;  /* Start with a small circle */
+        height: 2em;
+        opacity: 0;  /* Start invisible */
+    }
+    50% {
+        opacity: 1;/* Fade in */
+    }
+    100% {
+        width: 7em; 
+        height: 7em;
+    }
+}
+
+/* Styling for a square element that fades in */
+.square {
+    width: 9em;
+    height: 9em; 
+    position: absolute; 
+    background-color: #E6D6E9; 
+    right: 0; /* Align it to the right */
+    top: 50%; /* Position it vertically in the middle */
+    transform: translateY(368%); /* Move it out of view initially */
+    animation: fadeOut 2s ease-out forwards; /* Animate the opacity */
+}
+
+/* Fade-in animation for the square */
+@keyframes fadeOut {
+    0% {
+        opacity: 0; /* Start fully transparent */
+    }
+    100% {
+        opacity: 1; /* End fully opaque */
+    }
+}
+
+/* Circle inside the square */
+.square::before {
+    content: ""; /* Empty content */
+    width: 8.8em; /* Slightly smaller than the square */
+    height: 8.8em; /* Same height as width */
+    background-color: #fff; 
+    border-radius: 50%; /* Make it a circle */
+    position: absolute; /* Position it inside the square */
+    top: 50%; /* Center it vertically */
+    left: 50%; /* Center it horizontally */
+    transform: translate(-50%, -50%); /* Adjust for true centering */
+}
+
+/* A second square on the left side */
+.square2 {
+    width: 9em;
+    height: 9em;
+    background-color: #E6D6E9;
+    position: absolute;
+    left: 0; /* Align it to the left */
+    top: 50%;
+    transform: translateY(-406.5%); /* Move it out of view initially */
+    animation: fadeOut 2s ease-out forwards; /* Same fade-in effect */
+}
+
+@keyframes fadeOut{
+    0%{
+        opacity: 0;
+    }
+    100%{opacity: 1;}
+}
+
+/* Circle inside the second square */
+.square2::before {
+    content: "";
+    width: 8.8em;
+    height: 8.8em;
+    background-color: #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Half-circle animation on the left side */
+.circle3 {
+    width: 9em;
+    height: 5em;
+    background: #A990A8; /* Soft purple color */
+    border-top-left-radius: 19em; /* Large radius to create a curve */
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-305%); 
+    animation: quarterCircle 1s ease-out forwards; /* Animate the quarter-circle */
+}
+
+/* Animation to create the quarter-circle effect */
+@keyframes quarterCircle {
+    0% {
+        height: 0; /* Starting with no height */
+        border-top-left-radius: 0; /* No curve initially */
+    }
+    100% {
+        height: 9em; /* Full height */
+        border-top-left-radius: 19em; /* Full curve */
+    }
+}
+
+/* Another half-circle animation on the right side */
+.circle4 {
+    width: 9em;
+    height: 5em;
+    background: #A990A8;
+    border-top-left-radius: 11em; /* Smaller curve */
+    position: absolute;
+    right: 0; /* Align it to the right */
+    top: 50%;
+    transform: translateY(266.5%); /* Move it down slightly */
+    animation: quarterCircle4 1s ease-out forwards; /* Animate the quarter-circle */
+}
+
+/* Animation to create the quarter-circle effect for the second circle */
+@keyframes quarterCircle4 {
+    0% {
+        height: 0; /* Starting with no height */
+        border-top-left-radius: 0; /* No curve initially */
+    }
+    100% {
+        height: 9em; /* Full height */
+        border-top-left-radius: 19em; /* Full curve */
+    }
+}
+
+/* Styling for the project section heading */
+.project h1 {
+    font-size: 2.8em; /* Larger font size */
+    margin-top: 50px; /* Space from the top */
+    line-height: 1.5; /* Spacing between lines */
+    text-align: center; /* Centered text */
+}
+
+/* Decorative line after the project heading */
+.project h1::after {
+    content: ""; /* No content, just a line */
+    display: grid; /* Make it grid */
+    width: 55px; /* Width of the line */
+    height: 3.4px; /* Line height */
+    background-color: #DDC3D0; /* Line color */
+    border-radius: 2px; /* Rounded corners */
+
+    position: absolute;
+    transform: translateX(500%); /* Shift it to the right */
+    margin-top: 5px; /* Small space below the heading */
+}
+
+/* Styling for the project paragraph */
+.project p {
+    font-size: 1.5em; 
+    line-height: 1.5; /* Line spacing */
+    color: #7c6470; 
+    margin-top: 25px; /* Space above the paragraph */
+    text-align: center; /* Centered text */
+}
+
+.project-content h3{
+    font-size: 1.5em;
+    line-height: 2;
+}
+
+/* Styling for project content links */
+.project-content a {
+    display: block; /* Block-level link */
+    text-decoration: none; /* Remove underline */
+    color: #000000; 
+    font-size: 1.5em; /* Larger font size */
+    line-height: 2; /* Spacing between lines */
+    text-align: center; /* Centered text */
+}
+
+/* Styling for the video section heading */
+.video h1 {
+    font-size: 2.8em;
+    margin-top: 50px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* Decorative line after the video heading */
+.video h1::after {
+    content: "";
+    display: grid;
+    width: 45px;
+    height: 3.4px;
+    background-color: #DDC3D0;
+    border-radius: 2px;
+    position: absolute;
+    transform: translateX(409%); /* Shift it further to the right */
+}
+
+/* Styling for the video paragraph */
+.video p {
+    font-size: 1.5em;
+    line-height: 1.5;
+    color: #7c6470;
+    margin-top: 25px;
+    text-align: center; /* Centered text */
+}
+
+.video a{
+    font-size: 2em;
+    line-height: 4.5;
+    color: black;
+}
+
+.report h1{
+    font-size: 2.8em;
+    margin-top: 50px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.report h1::after{
+    content: "";
+    display: grid;
+    width: 45px;
+    height: 3.4px;
+    background-color: #DDC3D0;
+    border-radius: 2px;
+    position: absolute;
+    transform: translateX(420%);
+}
+
+.report p{
+    font-size: 1.5em;
+    line-height: 1.5;
+    color: #7c6470;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.report-content a{
+    color: #333;
+}
+
+.report-content {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.report-content h2 {
+    font-size: 2em;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+.report-content h3 {
+    font-size: 1.6em;
+    font-weight: 600;
+}
+
+.report-content h4 {
+    font-size: 1.6em; /* Increased size */
+    font-weight: 600;
+}
+
+.report-content h5 {
+    font-size: 1.6em; /* Increased size */
+    font-weight: 600;
+}
+
+.report-content h6 {
+    font-size: 1.6em; /* Increased size */
+    font-weight: 600;
+}
+
+
+/* Paragraph styling */
+.report-content p {
+    font-size: 1.3em;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    line-height: 1.8;
+    color: #333;
+    text-align: center;
+}
+
+/* Image Styling */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+    margin: 10px 0;
+}
+
+/* Validation Grid Styling */
+.validation-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.validation-item {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+}
+
+.validation-item p {
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.validation-item img {
+    margin: 10px 0;
+    border-radius: 6px;
+}
